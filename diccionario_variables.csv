@@ -1,0 +1,593 @@
+﻿key,source_name,label,field_type,section,page,formula_or_option,is_calculated,is_identifier
+apellido,Apellido,Apellido,Texto,Ingreso / Antecedentes,1,Indexados,False,True
+nombre,Nombre,Nombre,Texto,Ingreso / Antecedentes,1,Indexados,False,True
+edad,Edad,Edad,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+domicilio,Domicilio,Domicilio,Texto,Ingreso / Antecedentes,1,,False,True
+partido,Partido,Partido,Texto,Ingreso / Antecedentes,1,,False,True
+telefono,Teléfono,Teléfono,Texto,Ingreso / Antecedentes,1,,False,True
+id,id,id,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+dni,DNI,DNI,Texto,Ingreso / Antecedentes,1,Indexados,False,True
+ingreso,Ingreso,Ingreso,Numérico,Ingreso / Antecedentes,1,,False,False
+nivel_maximo_de_educacion,Nivel maximo de educacion,Nivel maximo de educacion,Texto,Ingreso / Antecedentes,1,,False,False
+apvivienda,APvivienda,APvivienda,Texto,Ingreso / Antecedentes,1,,False,False
+ingresos,Ingresos,Ingresos,Texto,Ingreso / Antecedentes,1,,False,False
+tiene_trabajo_estable,¿Tiene trabajo estable?,¿Tiene trabajo estable?,Numérico,Ingreso / Antecedentes,1,,False,False
+antecedentes_de_diabetes,Antecedentes de diabetes,Antecedentes de diabetes,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+tipo_de_diabetes,Tipo de diabetes,Tipo de diabetes,Numérico,Ingreso / Antecedentes,1,,False,False
+antecedentes_personales_de_diabetes_gestacional,Antecedentes personales de diabetes gestacional,Antecedentes personales de diabetes gestacional,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+antecedentes_de_enfermedad_renal,Antecedentes de enfermedad renal,Antecedentes de enfermedad renal,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+ha_fuera_del_embarazo,HA fuera del embarazo,HA fuera del embarazo,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+antecedentes_personales_de_preec,Antecedentes personales de PREEC,Antecedentes personales de PREEC,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+antecedentes_de_colagenopatia,Antecedentes de colagenopatía,Antecedentes de colagenopatía,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+que_colagenopatia,¿Qué colagenopatía?,¿Qué colagenopatía?,Texto,Ingreso / Antecedentes,1,,False,False
+saf,SAF,SAF,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+tabaco,Tabaco,Tabaco,Texto,Ingreso / Antecedentes,1,,False,False
+alcohol,Alcohol,Alcohol,Numérico,Ingreso / Antecedentes,1,,False,False
+drogas_ilicitas,Drogas ilícitas,Drogas ilícitas,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+cual_droga,¿Cuál droga?,¿Cuál droga?,Texto,Ingreso / Antecedentes,1,,False,False
+numero_de_familiares_de_primer_grado_hipertensos,Número de familiares de primer grado hipertensos,Número de familiares de primer grado hipertensos,Numérico,Ingreso / Antecedentes,1,,False,False
+madre_con_preeclampsia_eclampsia,Madre con preeclampsia_eclampsia,Madre con preeclampsia_eclampsia,Numérico,Nacimiento / Evento,1,,False,False
+cuantos_embarazos_tuvo_antes,¿Cuántos embarazos tuvo antes?,¿Cuántos embarazos tuvo antes?,Numérico,Ingreso / Antecedentes,1,,False,False
+abortos_1er_trimestre,Abortos 1er trimestre,Abortos 1er trimestre,Numérico,Ingreso / Antecedentes,1,,False,False
+abortos_despues_del_primer_trimestre,Abortos despúes del primer trimestre,Abortos despúes del primer trimestre,Numérico,Ingreso / Antecedentes,1,,False,False
+partos,Partos,Partos,Numérico,Ingreso / Antecedentes,1,,False,False
+cesareas,Cesáreas,Cesáreas,Numérico,Ingreso / Antecedentes,1,,False,False
+diabetes_gestacional_en_embarazo_previo,Diabetes gestacional en embarazo previo,Diabetes gestacional en embarazo previo,Numérico,Ingreso / Antecedentes,1,Indexados,False,False
+preeclampsia_eclampsia_en_embarazo_previo,Preeclampsia_eclampsia en embarazo previo,Preeclampsia_eclampsia en embarazo previo,Numérico,Nacimiento / Evento,1,Indexados,False,False
+nacidos_de_mas_de_4_kg,Nacidos de más de 4 kg,Nacidos de más de 4 kg,Numérico,Ingreso / Antecedentes,1,,False,False
+embarazo_numero,Embarazo número,Embarazo número,Numérico,Ingreso / Antecedentes,1,,False,False
+embarazo_multipe_numero,Embarazo múltipe _número_,Embarazo múltipe _número_,Numérico,Ingreso / Antecedentes,1,,False,False
+s14fecha,S14Fecha,S14Fecha,Fecha,Semana 14,2,,False,False
+s14_semanas_de_embarazo,S14 Semanas de embarazo,S14 Semanas de embarazo,Numérico,Semana 14,2,,False,False
+s14_ha_en_este_embarazo,S14 HA en este embarazo,S14 HA en este embarazo,Numérico,Semana 14,2,,False,False
+s14_diabetes_durante_este_embarazo,S14 Diabetes durante este embarazo,S14 Diabetes durante este embarazo,Numérico,Semana 14,2,,False,False
+s14_esta_tomando_aspirina,S14 ¿Está tomando aspirina?,S14 ¿Está tomando aspirina?,Numérico,Semana 14,2,,False,False
+s14_esta_tomando_calcio,S14 ¿Está tomando calcio?,S14 ¿Está tomando calcio?,Numérico,Semana 14,2,,False,False
+s14_medicamentos_para_la_presion,S14 Medicamentos para la presión,S14 Medicamentos para la presión,Numérico,Semana 14,2,,False,False
+s14_labetalol,S14 Labetalol,S14 Labetalol,Numérico,Semana 14,2,,False,False
+s14dosislabetalol,S14Dosislabetalol,S14Dosislabetalol,Texto,Semana 14,2,,False,False
+s14_metildopa,S14 Metildopa,S14 Metildopa,Numérico,Semana 14,2,,False,False
+s14dosismetildopa,S14Dosismetildopa,S14Dosismetildopa,Numérico,Semana 14,2,,False,False
+s14_amlodipina,S14 Amlodipina,S14 Amlodipina,Numérico,Semana 14,2,,False,False
+s14dosisbc,S14DosisBC,S14DosisBC,Texto,Semana 14,2,,False,False
+s14_insulina,S14 Insulina,S14 Insulina,Numérico,Semana 14,2,,False,False
+s14dosis_insulina,S14Dosis insulina,S14Dosis insulina,Texto,Semana 14,2,,False,False
+s14_heparina,S14 Heparina,S14 Heparina,Numérico,Semana 14,2,,False,False
+s14dosis_heparina,S14Dosis heparina,S14Dosis heparina,Texto,Semana 14,2,,False,False
+s14_peso_en_kg,S14 Peso en Kg,S14 Peso en Kg,Numérico,Semana 14,2,,False,False
+s14_altura_en_metros,S14 Altura en metros,S14 Altura en metros,Numérico,Semana 14,2,,False,False
+s14_pas1,S14 PAS1,S14 PAS1,Numérico,Semana 14,2,,False,False
+s14_pad1,S14 PAD1,S14 PAD1,Numérico,Semana 14,2,,False,False
+s14_fc,S14 FC,S14 FC,Numérico,Semana 14,2,,False,False
+s14_pas2,S14 PAS2,S14 PAS2,Numérico,Semana 14,2,,False,False
+s14_pad2,S14 PAD2,S14 PAD2,Numérico,Semana 14,2,,False,False
+s14_pas3,S14 PAS3,S14 PAS3,Numérico,Semana 14,2,,False,False
+s14_pad3,S14 PAD3,S14 PAD3,Numérico,Semana 14,2,,False,False
+vop_semana_14_primera,VOP semana 14 primera,VOP semana 14 primera,Numérico,Semana 14,2,,False,False
+vop_semana_14_segunda,VOP semana 14 segunda,VOP semana 14 segunda,Numérico,Semana 14,2,,False,False
+vop_semana_14_tercera,VOP semana 14 tercera,VOP semana 14 tercera,Numérico,Semana 14,2,,False,False
+s14_pas_mapa_24_hs,S14 PAS MAPA 24 hs,S14 PAS MAPA 24 hs,Numérico,Semana 14,2,,False,False
+s14_pad_mapa_24,S14 PAD MAPA 24,S14 PAD MAPA 24,Numérico,Semana 14,2,,False,False
+s14_fc_mapa_24_hs,S14 FC MAPA 24 hs,S14 FC MAPA 24 hs,Numérico,Semana 14,2,,False,False
+s14_pas_mapa_dia,S14 PAS MAPA dia,S14 PAS MAPA dia,Numérico,Semana 14,2,,False,False
+s14_pad_mapa_dia,S14 PAD MAPA dia,S14 PAD MAPA dia,Numérico,Semana 14,2,,False,False
+s14_fc_mapa_dia,S14 FC MAPA dia,S14 FC MAPA dia,Numérico,Semana 14,2,,False,False
+s14_pas_mapa_noche,S14 PAS MAPA noche,S14 PAS MAPA noche,Numérico,Semana 14,2,,False,False
+s14_pad_mapa_noche,S14 PAD MAPA noche,S14 PAD MAPA noche,Numérico,Semana 14,2,,False,False
+s14_fc_mapa_24_noche,S14 FC MAPA 24 noche,S14 FC MAPA 24 noche,Numérico,Semana 14,2,,False,False
+hemoglogina_s14,Hemoglogina S14,Hemoglogina S14,Numérico,Otros,2,,False,False
+plaquetas_s14,Plaquetas S14,Plaquetas S14,Numérico,Otros,2,,False,False
+glucemia_s14,Glucemia S14,Glucemia S14,Numérico,Otros,2,,False,False
+ptog_s14,PTOG S14,PTOG S14,Texto,Otros,2,,False,False
+creatinina_s14,Creatinina S14,Creatinina S14,Numérico,Otros,2,,False,False
+acido_urico_s14,Acido urico S14,Acido urico S14,Numérico,Otros,2,,False,False
+tgo_s14,TGO S14,TGO S14,Numérico,Otros,2,,False,False
+tgp_s14,TGP S14,TGP S14,Numérico,Otros,2,,False,False
+colesterol_total_s14,Colesterol total S14,Colesterol total S14,Numérico,Otros,3,,False,False
+colesterol_hdl_s14,Colesterol HDL S14,Colesterol HDL S14,Texto,Otros,3,,False,False
+trigliceridos_s14,Triglicéridos S14,Triglicéridos S14,Texto,Otros,3,,False,False
+na_s14,Na S14,Na S14,Texto,Otros,3,,False,False
+k_s14,K S14,K S14,Texto,Otros,3,,False,False
+s14albuminuria,S14albuminuria,S14albuminuria,Texto,Semana 14,3,,False,False
+s14proteinuria,S14proteinuria,S14proteinuria,Numérico,Semana 14,3,,False,False
+s14doppler,S14doppler,S14doppler,Texto,Semana 14,3,,False,False
+s20fecha,S20Fecha,S20Fecha,Fecha,Semana 20,3,,False,False
+s20_semanas_de_embarazo,S20_Semanas de embarazo,S20_Semanas de embarazo,Numérico,Semana 20,3,,False,False
+s20_ha_en_este_embarazo,S20_HA en este embarazo,S20_HA en este embarazo,Numérico,Semana 20,3,,False,False
+s20_diabetes_durante_este_embarazo,S20_Diabetes durante este embarazo,S20_Diabetes durante este embarazo,Numérico,Semana 20,3,,False,False
+s20_esta_tomando_aspirina,S20_¿Está tomando aspirina?,S20_¿Está tomando aspirina?,Numérico,Semana 20,3,,False,False
+s20_esta_tomando_calcio,S20_¿Está tomando calcio?,S20_¿Está tomando calcio?,Numérico,Semana 20,3,,False,False
+s20_medicamentos_para_la_presion,S20_Medicamentos para la presión,S20_Medicamentos para la presión,Numérico,Semana 20,3,,False,False
+s20_labetalol,S20_Labetalol,S20_Labetalol,Numérico,Semana 20,3,,False,False
+s20dosislabetalol,S20Dosislabetalol,S20Dosislabetalol,Texto,Semana 20,3,,False,False
+s20_metildopa,S20_Metildopa,S20_Metildopa,Numérico,Semana 20,3,,False,False
+s20dosismetildopa,S20Dosismetildopa,S20Dosismetildopa,Numérico,Semana 20,3,,False,False
+s20_amlodipina,S20_Amlodipina,S20_Amlodipina,Numérico,Semana 20,3,,False,False
+s20dosisbc,S20DosisBC,S20DosisBC,Numérico,Semana 20,3,,False,False
+s20_insulina,S20_Insulina,S20_Insulina,Numérico,Semana 20,3,,False,False
+s20dosis_insulina,S20Dosis insulina,S20Dosis insulina,Texto,Semana 20,3,,False,False
+s20_heparina,S20_Heparina,S20_Heparina,Numérico,Semana 20,3,,False,False
+s20dosis_heparina,S20Dosis heparina,S20Dosis heparina,Texto,Semana 20,3,,False,False
+s20_peso_en_kg,S20_Peso en Kg,S20_Peso en Kg,Numérico,Semana 20,3,,False,False
+s20_altura_en_metros,S20_Altura en metros,S20_Altura en metros,Numérico,Semana 20,3,,False,False
+s20_pas1,S20_PAS1,S20_PAS1,Numérico,Semana 20,3,,False,False
+s20_pad1,S20_PAD1,S20_PAD1,Numérico,Semana 20,3,,False,False
+s20_fc,S20_FC,S20_FC,Numérico,Semana 20,3,,False,False
+s20_pas2,S20_PAS2,S20_PAS2,Numérico,Semana 20,3,,False,False
+s20_pad2,S20_PAD2,S20_PAD2,Numérico,Semana 20,3,,False,False
+s20_pas3,S20_PAS3,S20_PAS3,Numérico,Semana 20,3,,False,False
+s20_pad3,S20_PAD3,S20_PAD3,Numérico,Semana 20,3,,False,False
+s20_vop_primera,S20 VOP primera,S20 VOP primera,Numérico,Semana 20,3,,False,False
+s20_vop_segunda,S20 VOP segunda,S20 VOP segunda,Numérico,Semana 20,3,,False,False
+s20_vop_tercera,S20 VOP tercera,S20 VOP tercera,Numérico,Semana 20,3,,False,False
+s20_pas_mapa_24_hs,S20 _PAS MAPA 24 hs,S20 _PAS MAPA 24 hs,Numérico,Semana 20,3,,False,False
+s20_pad_mapa_24,S20_PAD MAPA 24,S20_PAD MAPA 24,Numérico,Semana 20,3,,False,False
+s20_fc_mapa_24_hs,S20_FC MAPA 24 hs,S20_FC MAPA 24 hs,Numérico,Semana 20,3,,False,False
+s20_pas_mapa_dia,S20_PAS MAPA dia,S20_PAS MAPA dia,Numérico,Semana 20,3,,False,False
+s20_pad_mapa_dia,S20_PAD MAPA dia,S20_PAD MAPA dia,Numérico,Semana 20,3,,False,False
+s20_fc_mapa_dia,S20_FC MAPA dia,S20_FC MAPA dia,Numérico,Semana 20,3,,False,False
+s20_pas_mapa_noche,S20_PAS MAPA noche,S20_PAS MAPA noche,Numérico,Semana 20,3,,False,False
+s20_pad_mapa_noche,S20_PAD MAPA noche,S20_PAD MAPA noche,Numérico,Semana 20,3,,False,False
+s20_fc_mapa_24_noche,S20_FC MAPA 24 noche,S20_FC MAPA 24 noche,Numérico,Semana 20,3,,False,False
+hemoglogina_s20,Hemoglogina S20,Hemoglogina S20,Numérico,Semana 20,4,,False,False
+plaquetas_s20,Plaquetas S20,Plaquetas S20,Numérico,Semana 20,4,,False,False
+glucemia_s20,Glucemia S20,Glucemia S20,Numérico,Semana 20,4,,False,False
+ptog_s20,PTOG S20,PTOG S20,Texto,Semana 20,4,,False,False
+creatinina_s20,Creatinina S20,Creatinina S20,Numérico,Semana 20,4,,False,False
+acido_urico_s20,Acido urico S20,Acido urico S20,Numérico,Semana 20,4,,False,False
+tgo_s20,TGO S20,TGO S20,Numérico,Semana 20,4,,False,False
+tgp_s20,TGP S20,TGP S20,Numérico,Semana 20,4,,False,False
+colesterol_total_s20,Colesterol total S20,Colesterol total S20,Numérico,Semana 20,4,,False,False
+colesterol_hdl_s20,Colesterol HDL S20,Colesterol HDL S20,Numérico,Semana 20,4,,False,False
+trigliceridos_s20,Triglicéridos S20,Triglicéridos S20,Numérico,Semana 20,4,,False,False
+na_s20,Na S20,Na S20,Numérico,Semana 20,4,,False,False
+k_s20,K S20,K S20,Numérico,Semana 20,4,,False,False
+s20albuminuria,S20albuminuria,S20albuminuria,Numérico,Semana 20,4,,False,False
+s20proteinuria,S20proteinuria,S20proteinuria,Numérico,Semana 20,4,,False,False
+s20doppler,S20doppler,S20doppler,Texto,Semana 20,4,,False,False
+s30fecha,S30Fecha,S30Fecha,Fecha,Semana 30,4,Indexados,False,False
+s30_semanas_de_embarazo,S30__Semanas de embarazo,S30__Semanas de embarazo,Numérico,Semana 30,4,,False,False
+s30eaha,S30EAHA,S30EAHA,Numérico,Semana 30,4,,False,False
+s30_diabetes_durante_este_embarazo,S30__Diabetes durante este embarazo,S30__Diabetes durante este embarazo,Numérico,Semana 30,4,,False,False
+s30_esta_tomando_aspirina,S30__¿Está tomando aspirina?,S30__¿Está tomando aspirina?,Numérico,Semana 30,4,,False,False
+s30_esta_tomando_calcio,S30__¿Está tomando calcio?,S30__¿Está tomando calcio?,Numérico,Semana 30,4,,False,False
+s30_medicamentos_para_la_presion,S30__Medicamentos para la presión,S30__Medicamentos para la presión,Numérico,Semana 30,4,,False,False
+s30_labetalol,S30__Labetalol,S30__Labetalol,Numérico,Semana 30,4,,False,False
+s30dosislabetalol,S30Dosislabetalol,S30Dosislabetalol,Texto,Semana 30,4,,False,False
+s30_metildopa,S30__Metildopa,S30__Metildopa,Numérico,Semana 30,4,,False,False
+s30dosismetildopa,S30Dosismetildopa,S30Dosismetildopa,Texto,Semana 30,4,,False,False
+s30_amlodipina,S30__Amlodipina,S30__Amlodipina,Numérico,Semana 30,4,,False,False
+s30dosisbc,S30DosisBC,S30DosisBC,Texto,Semana 30,4,,False,False
+s30_insulina,S30__Insulina,S30__Insulina,Numérico,Semana 30,4,,False,False
+s30dosis_insulina,S30Dosis insulina,S30Dosis insulina,Texto,Semana 30,4,,False,False
+s30_heparina,S30__Heparina,S30__Heparina,Numérico,Semana 30,4,,False,False
+s30dosis_heparina,S30Dosis heparina,S30Dosis heparina,Texto,Semana 30,4,,False,False
+s30_peso_en_kg,S30__Peso en Kg,S30__Peso en Kg,Numérico,Semana 30,4,Indexados,False,False
+s30_altura_en_metros,S30__Altura en metros,S30__Altura en metros,Numérico,Semana 30,4,Indexados,False,False
+s30_pas1,S30__PAS1,S30__PAS1,Numérico,Semana 30,4,,False,False
+s30_pad1,S30__PAD1,S30__PAD1,Numérico,Semana 30,4,,False,False
+s30_fc,S30__FC,S30__FC,Numérico,Semana 30,4,,False,False
+s30_pas2,S30__PAS2,S30__PAS2,Numérico,Semana 30,4,,False,False
+s30_pad2,S30__PAD2,S30__PAD2,Numérico,Semana 30,4,,False,False
+s30_pas3,S30__PAS3,S30__PAS3,Numérico,Semana 30,4,,False,False
+s30_pad3,S30__PAD3,S30__PAD3,Numérico,Semana 30,4,,False,False
+s30_vop_primera,S30_VOP primera,S30_VOP primera,Numérico,Semana 30,4,,False,False
+s30_vop_segunda,S30_VOP segunda,S30_VOP segunda,Numérico,Semana 30,4,,False,False
+s30_vop_tercera,S30_VOP tercera,S30_VOP tercera,Numérico,Semana 30,5,,False,False
+s30_pas_mapa_24_hs,S30__PAS MAPA 24 hs,S30__PAS MAPA 24 hs,Numérico,Semana 30,5,,False,False
+s30_pad_mapa_24,S30__PAD MAPA 24,S30__PAD MAPA 24,Numérico,Semana 30,5,,False,False
+s30_fc_mapa_24_hs,S30__FC MAPA 24 hs,S30__FC MAPA 24 hs,Numérico,Semana 30,5,,False,False
+s30_pas_mapa_dia,S30__PAS MAPA dia,S30__PAS MAPA dia,Numérico,Semana 30,5,,False,False
+s30_pad_mapa_dia,S30__PAD MAPA dia,S30__PAD MAPA dia,Numérico,Semana 30,5,,False,False
+s30_fc_mapa_dia,S30__FC MAPA dia,S30__FC MAPA dia,Numérico,Semana 30,5,,False,False
+s30_pas_mapa_noche,S30__PAS MAPA noche,S30__PAS MAPA noche,Numérico,Semana 30,5,,False,False
+s30_pad_mapa_noche,S30__PAD MAPA noche,S30__PAD MAPA noche,Numérico,Semana 30,5,,False,False
+s30_fc_mapa_24_noche,S30__FC MAPA 24 noche,S30__FC MAPA 24 noche,Numérico,Semana 30,5,,False,False
+hemoglogina_s30,Hemoglogina S30,Hemoglogina S30,Numérico,Semana 30,5,,False,False
+plaquetas_s30,Plaquetas S30,Plaquetas S30,Numérico,Semana 30,5,,False,False
+glucemia_s30,Glucemia S30,Glucemia S30,Numérico,Semana 30,5,,False,False
+ptog_s30,PTOG S30,PTOG S30,Texto,Semana 30,5,,False,False
+creatinina_s30,Creatinina S30,Creatinina S30,Numérico,Semana 30,5,,False,False
+acido_urico_s30,Acido urico S30,Acido urico S30,Numérico,Semana 30,5,,False,False
+tgo_s30,TGO S30,TGO S30,Numérico,Semana 30,5,,False,False
+tgp_s30,TGP S30,TGP S30,Numérico,Semana 30,5,,False,False
+colesterol_total_s30,Colesterol total S30,Colesterol total S30,Numérico,Semana 30,5,,False,False
+colesterol_hdl_s30,Colesterol HDL S30,Colesterol HDL S30,Numérico,Semana 30,5,,False,False
+trigliceridos_s30,Triglicéridos S30,Triglicéridos S30,Numérico,Semana 30,5,,False,False
+na_s30,Na S30,Na S30,Numérico,Semana 30,5,,False,False
+k_s30,K S30,K S30,Numérico,Semana 30,5,,False,False
+s30albuminuria,S30albuminuria,S30albuminuria,Numérico,Semana 30,5,,False,False
+s30proteinuria,S30proteinuria,S30proteinuria,Numérico,Semana 30,5,,False,False
+s30doppler,S30doppler,S30doppler,Texto,Semana 30,5,,False,False
+fecha_del_nacimiento,Fecha del Nacimiento,Fecha del Nacimiento,Fecha,Nacimiento / Evento,5,Indexados,False,False
+semanas_de_embarazo,___Semanas de embarazo,___Semanas de embarazo,Numérico,Otros,5,Indexados,False,False
+tipo_de_nacimiento,Tipo de nacimiento,Tipo de nacimiento,Texto,Nacimiento / Evento,5,,False,False
+nacio_vivo,¿Nació vivo?,¿Nació vivo?,Texto,Nacimiento / Evento,5,Indexados,False,False
+epipeso,EPIpeso,EPIpeso,Numérico,Nacimiento / Evento,5,Indexados,False,False
+apgar,APGAR,APGAR,Numérico,Nacimiento / Evento,5,,False,False
+preeclampsia,Preeclampsia,Preeclampsia,Numérico,Nacimiento / Evento,5,Indexados,False,False
+eclampsia,Eclampsia,Eclampsia,Numérico,Nacimiento / Evento,5,Indexados,False,False
+help,HELP,HELP,Numérico,Nacimiento / Evento,5,Indexados,False,False
+induccion_por_doppler_patologico,Inducción por doppler patológico,Inducción por doppler patológico,Numérico,Nacimiento / Evento,5,,False,False
+mes_post_finalizacion_3m,mes post finalizacion 3m,mes post finalizacion 3m,Numérico,Otros,5,,False,False
+pas1pas2pas3_puerp_3m,PAS1PAS2PAS3 puerp 3m,PAS1PAS2PAS3 puerp 3m,Cálculo (Numérico),Puerperio 3 meses,5,= (PAS1 puerp 3m + PAS2 puerp 3m + PAS3 puerp 3m)/3,True,False
+pad1pad2pad3_puerp_3m,PAD1PAD2PAD3 puerp 3m,PAD1PAD2PAD3 puerp 3m,Cálculo (Numérico),Puerperio 3 meses,5,= (PAD1 puerp 3m + PAD2 puerp 3m + PAD3 puerp 3m) / 3,True,False
+mapapas24_puerp_3m,MAPAPAS24 puerp 3m,MAPAPAS24 puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+mapapad24_puerp_3m,MAPAPAD24 puerp 3m,MAPAPAD24 puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+mapapasdia_puerp_3m,MAPAPASdia puerp 3m,MAPAPASdia puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+mapamaddia_puerp_3m,MAPAMADdia puerp 3m,MAPAMADdia puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+mapapasnoche_puerp_3m,MAPAPASnoche puerp 3m,MAPAPASnoche puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+mapapadnoche_puerp_3m,MAPAPADnoche puerp 3m,MAPAPADnoche puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+peso_post_puerp_3m,peso post puerp 3m,peso post puerp 3m,Texto,Puerperio 3 meses,5,,False,False
+glucemia_puerp_3m,glucemia puerp 3m,glucemia puerp 3m,Numérico,Puerperio 3 meses,5,,False,False
+hg_puerp_3m,Hg puerp 3m,Hg puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+creatinina_puerp_3m,creatinina puerp 3m,creatinina puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+k_puerp_3m,K puerp 3m,K puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+na_puerp_3m,NA puerp 3m,NA puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+ct_puerp_3m,CT puerp 3m,CT puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+hdl_puerp_3m,HDL puerp 3m,HDL puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+tg_puerp_3m,TG puerp 3m,TG puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+microalbuminuria_puerp_3m,Microalbuminuria puerp 3m,Microalbuminuria puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+proteinuria_puerp_3m,Proteinuria puerp 3m,Proteinuria puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+ecocardio_dpp_puerp_3m,ecocardio DPP puerp 3m,ecocardio DPP puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+ecocardio_imv_puerp_3m,Ecocardio IMV puerp 3m,Ecocardio IMV puerp 3m,Texto,Puerperio 3 meses,6,,False,False
+ecocardio_ddvi_puerp_3m,Ecocardio DDVI puerp 3m,Ecocardio DDVI puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+ecocardio_sdvi_puerp_3m,Ecocardio SdVI puerp 3m,Ecocardio SdVI puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+ecocardio_fey_puerp_3m,Ecocardio Fey puerp 3m,Ecocardio Fey puerp 3m,Numérico,Puerperio 3 meses,6,,False,False
+fecha_actual,FECHA ACTUAL,FECHA ACTUAL,Fecha,Otros,6,Indexados,False,False
+usuario_actual,USUARIO ACTUAL,USUARIO ACTUAL,Texto,Otros,6,Indexados,False,False
+pas_mapa_24_hs_20_rep1,PAS MAPA 24 hs 20 rep1,PAS MAPA 24 hs 20 rep1,Numérico,Semana 20,6,,False,False
+pad_mapa_24_20_rep1,PAD MAPA 24 20 rep1,PAD MAPA 24 20 rep1,Numérico,Semana 20,6,,False,False
+fc_mapa_24_hs_20_rep1,FC MAPA 24 hs 20 rep1,FC MAPA 24 hs 20 rep1,Numérico,Semana 20,6,,False,False
+pas_mapa_dia_20_rep1,PAS MAPA dia 20 rep1,PAS MAPA dia 20 rep1,Numérico,Semana 20,6,,False,False
+pad_mapa_dia_20_rep1,PAD MAPA dia 20 rep1,PAD MAPA dia 20 rep1,Numérico,Semana 20,6,,False,False
+fc_mapa_dia_20_rep1,FC MAPA dia 20 rep1,FC MAPA dia 20 rep1,Numérico,Semana 20,6,,False,False
+pas_mapa_noche_20_rep1,PAS MAPA noche 20 rep1,PAS MAPA noche 20 rep1,Numérico,Semana 20,6,,False,False
+pad_mapa_noche_20_rep1,PAD MAPA noche 20 rep1,PAD MAPA noche 20 rep1,Numérico,Semana 20,6,,False,False
+fc_mapa_24_noche_20_rep1,FC MAPA 24 noche 20 rep1,FC MAPA 24 noche 20 rep1,Numérico,Semana 20,6,,False,False
+pas_mapa_24_hs_20_rep2,PAS MAPA 24 hs 20 rep2,PAS MAPA 24 hs 20 rep2,Numérico,Semana 20,6,,False,False
+pad_mapa_24_20_rep2,PAD MAPA 24 20 rep2,PAD MAPA 24 20 rep2,Numérico,Semana 20,6,,False,False
+fc_mapa_24_hs_20_rep2,FC MAPA 24 hs 20 rep2,FC MAPA 24 hs 20 rep2,Numérico,Semana 20,6,,False,False
+pas_mapa_dia_20_rep2,PAS MAPA dia 20 rep2,PAS MAPA dia 20 rep2,Numérico,Semana 20,6,,False,False
+pad_mapa_dia_20_rep2,PAD MAPA dia 20 rep2,PAD MAPA dia 20 rep2,Numérico,Semana 20,6,,False,False
+fc_mapa_dia_20_rep2,FC MAPA dia 20 rep2,FC MAPA dia 20 rep2,Numérico,Semana 20,6,,False,False
+pas_mapa_noche_20_rep2,PAS MAPA noche 20 rep2,PAS MAPA noche 20 rep2,Numérico,Semana 20,6,,False,False
+pad_mapa_noche_20_rep2,PAD MAPA noche 20 rep2,PAD MAPA noche 20 rep2,Numérico,Semana 20,6,,False,False
+fc_mapa_24_noche_20_rep2,FC MAPA 24 noche 20 rep2,FC MAPA 24 noche 20 rep2,Numérico,Semana 20,6,,False,False
+pas_mapa_24_hs_30_rep1,__PAS MAPA 24 hs 30 rep1,__PAS MAPA 24 hs 30 rep1,Numérico,Semana 30,6,,False,False
+pad_mapa_24_30_rep1,__PAD MAPA 24 30 rep1,__PAD MAPA 24 30 rep1,Numérico,Semana 30,6,,False,False
+fc_mapa_24_hs_30_rep1,__FC MAPA 24 hs 30 rep1,__FC MAPA 24 hs 30 rep1,Numérico,Semana 30,6,,False,False
+pas_mapa_dia_30_rep1,__PAS MAPA dia 30 rep1,__PAS MAPA dia 30 rep1,Numérico,Semana 30,6,,False,False
+pad_mapa_dia_30_rep1,__PAD MAPA dia 30 rep1,__PAD MAPA dia 30 rep1,Numérico,Semana 30,6,,False,False
+fc_mapa_dia_30_rep1,__FC MAPA dia 30 rep1,__FC MAPA dia 30 rep1,Numérico,Semana 30,6,,False,False
+pas_mapa_noche_30_rep1,__PAS MAPA noche 30 rep1,__PAS MAPA noche 30 rep1,Numérico,Semana 30,6,,False,False
+pad_mapa_noche_30_rep1,__PAD MAPA noche 30 rep1,__PAD MAPA noche 30 rep1,Numérico,Semana 30,6,,False,False
+fc_mapa_24_noche_30_rep1,__FC MAPA 24 noche 30 rep1,__FC MAPA 24 noche 30 rep1,Numérico,Semana 30,6,,False,False
+pas_mapa_24_hs_30_rep2,__PAS MAPA 24 hs 30 rep2,__PAS MAPA 24 hs 30 rep2,Numérico,Semana 30,6,,False,False
+pad_mapa_24_30_rep2,__PAD MAPA 24 30 rep2,__PAD MAPA 24 30 rep2,Numérico,Semana 30,6,,False,False
+fc_mapa_24_hs_30_rep2,__FC MAPA 24 hs 30 rep2,__FC MAPA 24 hs 30 rep2,Numérico,Semana 30,6,,False,False
+pas_mapa_dia_30_rep2,__PAS MAPA dia 30 rep2,__PAS MAPA dia 30 rep2,Numérico,Semana 30,6,,False,False
+pad_mapa_dia_30_rep2,__PAD MAPA dia 30 rep2,__PAD MAPA dia 30 rep2,Numérico,Semana 30,7,,False,False
+fc_mapa_dia_30_rep2,__FC MAPA dia 30 rep2,__FC MAPA dia 30 rep2,Numérico,Semana 30,7,,False,False
+pas_mapa_noche_30_rep2,__PAS MAPA noche 30 rep2,__PAS MAPA noche 30 rep2,Numérico,Semana 30,7,,False,False
+pad_mapa_noche_30_rep2,__PAD MAPA noche 30 rep2,__PAD MAPA noche 30 rep2,Numérico,Semana 30,7,,False,False
+fc_mapa_24_noche_30_rep2,__FC MAPA 24 noche 30 rep2,__FC MAPA 24 noche 30 rep2,Numérico,Semana 30,7,,False,False
+riesgo_de_embarazo,RIESGO DE EMBARAZO,RIESGO DE EMBARAZO,Texto,Otros,7,Indexados,False,False
+pas1_rep_20,PAS1 rep 20,PAS1 rep 20,Numérico,Otros,7,,False,False
+pad1_rep_20,PAD1 rep 20,PAD1 rep 20,Numérico,Otros,7,,False,False
+fc_rep_20,FC rep 20,FC rep 20,Numérico,Otros,7,,False,False
+pas2_rep_20,PAS2 rep 20,PAS2 rep 20,Numérico,Otros,7,,False,False
+pad2_rep_20,PAD2 rep 20,PAD2 rep 20,Numérico,Otros,7,,False,False
+pas3_rep_20,PAS3 rep 20,PAS3 rep 20,Numérico,Otros,7,,False,False
+pad3_rep_20,PAD3 rep 20,PAD3 rep 20,Numérico,Otros,7,,False,False
+pas1_rep_30,PAS1  rep 30,PAS1  rep 30,Numérico,Otros,7,,False,False
+pad1_rep_30,PAD1 rep 30,PAD1 rep 30,Numérico,Otros,7,,False,False
+fc_rep_30,FC rep 30,FC rep 30,Numérico,Otros,7,,False,False
+pas2_rep_30,PAS2 rep 30,PAS2 rep 30,Numérico,Otros,7,,False,False
+pad2_rep_30,PAD2 rep 30,PAD2 rep 30,Numérico,Otros,7,,False,False
+pas3_rep_30,PAS3 rep 30,PAS3 rep 30,Numérico,Otros,7,,False,False
+pad3_rep_30,PAD3 rep 30,PAD3 rep 30,Numérico,Otros,7,,False,False
+pas1_rep_20_2,PAS1 rep 20 2,PAS1 rep 20 2,Numérico,Semana 20,7,,False,False
+pad1_rep_20_2,PAD1 rep 20 2,PAD1 rep 20 2,Numérico,Semana 20,7,,False,False
+fc_rep_20_2,FC rep 20 2,FC rep 20 2,Numérico,Semana 20,7,,False,False
+pas2_rep_20_2,PAS2 rep 20 2,PAS2 rep 20 2,Numérico,Semana 20,7,,False,False
+pad2_rep_20_2,PAD2 rep 20 2,PAD2 rep 20 2,Numérico,Semana 20,7,,False,False
+pas3_rep_20_2,PAS3 rep 20 2,PAS3 rep 20 2,Numérico,Semana 20,7,,False,False
+pad3_rep_20_2,PAD3 rep 20 2,PAD3 rep 20 2,Numérico,Semana 20,7,,False,False
+pas1_rep_30_2,PAS1  rep 30 2,PAS1  rep 30 2,Numérico,Otros,7,,False,False
+pad1_rep_30_2,PAD1 rep 30 2,PAD1 rep 30 2,Numérico,Otros,7,,False,False
+fc_rep_30_2,FC rep 30 2,FC rep 30 2,Numérico,Otros,7,,False,False
+pas2_rep_30_2,PAS2 rep 30 2,PAS2 rep 30 2,Numérico,Otros,7,,False,False
+pad2_rep_30_2,PAD2 rep 30 2,PAD2 rep 30 2,Numérico,Otros,7,,False,False
+pas3_rep_30_2,PAS3 rep 30 2,PAS3 rep 30 2,Numérico,Otros,7,,False,False
+pad3_rep_30_2,PAD3 rep 30 2,PAD3 rep 30 2,Numérico,Otros,7,,False,False
+glucemia_puerp_6m,glucemia puerp 6m,glucemia puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+hg_puerp_6m,Hg puerp 6m,Hg puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+creatinina_puerp_6m,creatinina puerp 6m,creatinina puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+k_puerp_6m,K puerp 6m,K puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+na_puerp_6m,NA puerp 6m,NA puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+ct_puerp_6m,CT puerp 6m,CT puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+hdl_puerp_6m,HDL puerp 6m,HDL puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+tg_puerp_6m,TG puerp 6m,TG puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+microalbuminuria_puerp_6m,Microalbuminuria puerp 6m,Microalbuminuria puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+proteinuria_puerp_6m,Proteinuria puerp 6m,Proteinuria puerp 6m,Numérico,Puerperio 6 meses,7,,False,False
+mes_post_finalizacion_12m,mes post finalizacion 12m,mes post finalizacion 12m,Numérico,Otros,7,,False,False
+pas1pas2pas3_puerp_12m,PAS1PAS2PAS3 puerp 12m,PAS1PAS2PAS3 puerp 12m,Cálculo (Numérico),Puerperio 12 meses,7,= (PAS1 puerp 12m + PAS2 puerp 12m + PAS3 puerp 12m) / 3,True,False
+pad1pad2pad3_puerp_12m,PAD1PAD2PAD3 puerp 12m,PAD1PAD2PAD3 puerp 12m,Cálculo (Numérico),Puerperio 12 meses,7,= (PAD1 puerp 12m + PAD2 puerp 12m + PAD3 puerp 12m) / 3,True,False
+mapapas24_puerp_12m,MAPAPAS24 puerp 12m,MAPAPAS24 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+mapapad24_puerp_12m,MAPAPAD24 puerp 12m,MAPAPAD24 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+mapapasdia_puerp_12m,MAPAPASdia puerp 12m,MAPAPASdia puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+mapamaddia_puerp_12m,MAPAMADdia puerp 12m,MAPAMADdia puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+mapapasnoche_puerp_12m,MAPAPASnoche puerp 12m,MAPAPASnoche puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+mapapadnoche_puerp_12m,MAPAPADnoche puerp 12m,MAPAPADnoche puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+peso_post_puerp_12m,peso post puerp 12m,peso post puerp 12m,Texto,Puerperio 12 meses,8,,False,False
+glucemia_puerp_12m,glucemia puerp 12m,glucemia puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+hg_puerp_12m,Hg puerp 12m,Hg puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+creatinina_puerp_12m,creatinina puerp 12m,creatinina puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+k_puerp_12m,K puerp 12m,K puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+na_puerp_12m,NA puerp 12m,NA puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+ct_puerp_12m,CT puerp 12m,CT puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+hdl_puerp_12m,HDL puerp 12m,HDL puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+tg_puerp_12m,TG puerp 12m,TG puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+microalbuminuria_puerp_12m,Microalbuminuria puerp 12m,Microalbuminuria puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+proteinuria_puerp_12m,Proteinuria puerp 12m,Proteinuria puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+ecocardio_dpp_puerp_12m,ecocardio DPP puerp 12m,ecocardio DPP puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+ecocardio_imv_puerp_12m,Ecocardio IMV puerp 12m,Ecocardio IMV puerp 12m,Texto,Puerperio 12 meses,8,,False,False
+ecocardio_ddvi_puerp_12m,Ecocardio DDVI puerp 12m,Ecocardio DDVI puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+ecocardio_sdvi_puerp_12m,Ecocardio SdVI puerp 12m,Ecocardio SdVI puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+ecocardio_fey_puerp_12m,Ecocardio Fey puerp 12m,Ecocardio Fey puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+evol_y_tto_puerp_3m,EVOL Y TTO PUERP 3M,EVOL Y TTO PUERP 3M,Texto,Puerperio 3 meses,8,,False,False
+evol_y_tto_puerp_6m,EVOL Y TTO PUERP 6M,EVOL Y TTO PUERP 6M,Texto,Puerperio 6 meses,8,,False,False
+evol_y_tto_puerp_12m,EVOL Y TTO PUERP 12M,EVOL Y TTO PUERP 12M,Texto,Puerperio 12 meses,8,,False,False
+evol_y_tto_mapa1,EVOL Y TTO MAPA1,EVOL Y TTO MAPA1,Texto,Otros,8,,False,False
+evol_y_tto_mapa2,EVOL Y TTO MAPA2,EVOL Y TTO MAPA2,Texto,Otros,8,,False,False
+evol_y_tto_cons1,EVOL Y TTO CONS1,EVOL Y TTO CONS1,Texto,Otros,8,,False,False
+evol_y_tto_cons2,EVOL Y TTO CONS2,EVOL Y TTO CONS2,Texto,Otros,8,,False,False
+evol_y_tto_mapa1_s30,EVOL Y TTO MAPA1 S30,EVOL Y TTO MAPA1 S30,Texto,Semana 30,8,,False,False
+evol_y_tto_mapa2_s30,EVOL Y TTO MAPA2 S30,EVOL Y TTO MAPA2 S30,Texto,Semana 30,8,,False,False
+evol_y_tto_cons1_s30,EVOL Y TTO CONS1 S30,EVOL Y TTO CONS1 S30,Texto,Semana 30,8,,False,False
+evol_y_tto_cons2_s30,EVOL Y TTO CONS2 S30,EVOL Y TTO CONS2 S30,Texto,Semana 30,8,,False,False
+pas1_puerp_3m,PAS1 puerp 3m,PAS1 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+pad1_puerp_3m,PAD1 puerp 3m,PAD1 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+pas2_puerp_3m,PAS2 puerp 3m,PAS2 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+pas3_puerp_3m,PAS3 puerp 3m,PAS3 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+pad2_puerp_3m,PAD2 puerp 3m,PAD2 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+pad3_puerp_3m,PAD3 puerp 3m,PAD3 puerp 3m,Numérico,Puerperio 3 meses,8,,False,False
+fc_puerp_3m,FC PUERP 3m,FC PUERP 3m,Numérico,Puerperio 3 meses,8,,False,False
+pas1_puerp_12m,PAS1 puerp 12m,PAS1 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+pas2_puerp_12m,PAS2 puerp 12m,PAS2 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+pas3_puerp_12m,PAS3 puerp 12m,PAS3 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+pad1_puerp_12m,PAD1 puerp 12m,PAD1 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+pad2_puerp_12m,PAD2 puerp 12m,PAD2 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+pad3_puerp_12m,PAD3 puerp 12m,PAD3 puerp 12m,Numérico,Puerperio 12 meses,8,,False,False
+fc_puerp_12m,FC PUERP 12m,FC PUERP 12m,Numérico,Puerperio 12 meses,8,,False,False
+nombre_hijo,NOMBRE HIJO,NOMBRE HIJO,Texto,Hijo / MDPA nocturna,8,,False,False
+sexo_hijo,SEXO HIJO,SEXO HIJO,Texto,Hijo / MDPA nocturna,9,,False,False
+edad_hijo,EDAD HIJO,EDAD HIJO,Texto,Hijo / MDPA nocturna,9,,False,False
+pas1_hijo,PAS1 HIJO,PAS1 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas2_hijo,PAS2 HIJO,PAS2 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas3_hijo,PAS3 HIJO,PAS3 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_hijo,PAD1 HIJO,PAD1 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad2_hijo,PAD2 HIJO,PAD2 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad3_hijo,PAD3 HIJO,PAD3 HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_hijo,FC HIJO,FC HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+peso_hijo,PESO HIJO,PESO HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+talla_hijo,TALLA HIJO,TALLA HIJO,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia1_n_3hs,PAS1 DIA1 N 3HS,PAS1 DIA1 N 3HS,Numérico,Hijo / MDPA nocturna,9,Indexados,False,False
+pad1_dia1_n_3hs,PAD1 DIA1 N 3HS,PAD1 DIA1 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia1_n_3hs,FC DIA1 N 3HS,FC DIA1 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia2_n_3hs,PAS1 DIA2 N 3HS,PAS1 DIA2 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia2_n_3hs,PAD1 DIA2 N 3HS,PAD1 DIA2 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia2_n_3hs,FC DIA2 N 3HS,FC DIA2 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia3_n_3hs,PAS1 DIA3 N 3HS,PAS1 DIA3 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia3_n_3hs,PAD1 DIA3 N 3HS,PAD1 DIA3 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia3_n_3hs,FC DIA3 N 3HS,FC DIA3 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia4_n_3hs,PAS1 DIA4 N 3HS,PAS1 DIA4 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia4_n_3hs,PAD1 DIA4 N 3HS,PAD1 DIA4 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia4_n_3hs,FC DIA4 N 3HS,FC DIA4 N 3HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia1_n_4hs,PAS1 DIA1 N 4HS,PAS1 DIA1 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia1_n_4hs,PAD1 DIA1 N 4HS,PAD1 DIA1 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia1_n_4hs,FC DIA1 N 4HS,FC DIA1 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia2_n_4hs,PAS1 DIA2 N 4HS,PAS1 DIA2 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia2_n_4hs,PAD1 DIA2 N 4HS,PAD1 DIA2 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia2_n_4hs,FC DIA2 N 4HS,FC DIA2 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia3_n_4hs,PAS1 DIA3 N 4HS,PAS1 DIA3 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia3_n_4hs,PAD1 DIA3 N 4HS,PAD1 DIA3 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia3_n_4hs,FC DIA3 N 4HS,FC DIA3 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia4_n_4hs,PAS1 DIA4 N 4HS,PAS1 DIA4 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia4_n_4hs,PAD1 DIA4 N 4HS,PAD1 DIA4 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia4_n_4hs,FC DIA4 N 4HS,FC DIA4 N 4HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia1_n_5hs,PAS1 DIA1 N 5HS,PAS1 DIA1 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia1_n_5hs,PAD1 DIA1 N 5HS,PAD1 DIA1 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia1_n_5hs,FC DIA1 N 5HS,FC DIA1 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia2_n_5hs,PAS1 DIA2 N 5HS,PAS1 DIA2 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia2_n_5hs,PAD1 DIA2 N 5HS,PAD1 DIA2 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia2_n_5hs,FC DIA2 N 5HS,FC DIA2 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia3_n_5hs,PAS1 DIA3 N 5HS,PAS1 DIA3 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia3_n_5hs,PAD1 DIA3 N 5HS,PAD1 DIA3 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia3_n_5hs,FC DIA3 N 5HS,FC DIA3 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pas1_dia4_n_5hs,PAS1 DIA4 N 5HS,PAS1 DIA4 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+pad1_dia4_n_5hs,PAD1 DIA4 N 5HS,PAD1 DIA4 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+fc_dia4_n_5hs,FC DIA4 N 5HS,FC DIA4 N 5HS,Numérico,Hijo / MDPA nocturna,9,,False,False
+puerperio_tto_3m,PUERPERIO TTO 3M,PUERPERIO TTO 3M,Texto,Puerperio 3 meses,9,,False,False
+puerperio_tto_6m,PUERPERIO TTO 6M,PUERPERIO TTO 6M,Texto,Puerperio 6 meses,10,,False,False
+puerperio_tto_12m,PUERPERIO TTO 12M,PUERPERIO TTO 12M,Texto,Puerperio 12 meses,10,,False,False
+puerperio_drogas_3m,PUERPERIO DROGAS 3M,PUERPERIO DROGAS 3M,Texto,Puerperio 3 meses,10,,False,False
+puerperio_drogas_6m,PUERPERIO DROGAS 6M,PUERPERIO DROGAS 6M,Texto,Puerperio 6 meses,10,,False,False
+puerperio_drogas_12m,PUERPERIO DROGAS 12M,PUERPERIO DROGAS 12M,Texto,Puerperio 12 meses,10,,False,False
+fecha_cal_sueno,Fecha cal sueño,Fecha cal sueño,Fecha,Sueño / MDPA-MAPA,10,,False,False
+cs1,CS1,CS1,Texto,Sueño / MDPA-MAPA,10,"1.- Durante el último mes, ¿cuál ha sido, normalmente, su hora de acostarse?",False,False
+cs2_15,CS2 15,CS2 15,Texto,Sueño / MDPA-MAPA,10,"2.- ¿Cuánto tiempo habrá tardado en dormirse, normalmente, las noches del último mes?",False,False
+cs2_16_30,CS2 16 30,CS2 16 30,Texto,Sueño / MDPA-MAPA,10,"2.- ¿Cuánto tiempo habrá tardado en dormirse, normalmente, las noches del último mes?",False,False
+cs2_31_60,CS2 31 60,CS2 31 60,Texto,Sueño / MDPA-MAPA,10,"2.- ¿Cuánto tiempo habrá tardado en dormirse, normalmente, las noches del último mes?",False,False
+cs2_31_mas_de_60,CS2 31 MAS DE 60,CS2 31 MAS DE 60,Texto,Sueño / MDPA-MAPA,10,"2.- ¿Cuánto tiempo habrá tardado en dormirse, normalmente, las noches del último mes?",False,False
+cs3,CS3,CS3,Texto,Sueño / MDPA-MAPA,10,"3.- Durante el último mes, ¿a qué hora se ha levantado habitualmente por la mañana?",False,False
+cs4,CS4,CS4,Texto,Sueño / MDPA-MAPA,10,4.- ¿Cuántas horas calcula que habrá dormido verdaderamente cada noche durante el último mes? (no cuente las horas que permaneció acostado sin dormir),False,False
+v_5aa,5AA,5AA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ab,5AB,5AB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ac,5AC,5AC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ad,5AD,5AD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ba,5BA,5BA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5bb,5BB,5BB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5bc,5BC,5BC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5bd,5BD,5BD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ca,5CA,5CA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5cb,5CB,5CB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5cc,5CC,5CC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5cd,5CD,5CD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5db,5DB,5DB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5dc,5DC,5DC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5dd,5DD,5DD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5da,5DA,5DA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ea,5EA,5EA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5eb,5EB,5EB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ec,5EC,5EC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ed,5ED,5ED,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5fa,5FA,5FA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5fb,5FB,5FB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5fc,5FC,5FC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5fd,5FD,5FD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ga,5GA,5GA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5gb,5GB,5GB,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5gc,5GC,5GC,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5gd,5GD,5GD,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5ha,5HA,5HA,Texto,Sueño / MDPA-MAPA,10,,False,False
+v_5hb,5HB,5HB,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5hc,5HC,5HC,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5hd,5HD,5HD,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5ia,5IA,5IA,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5ib,5IB,5IB,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5ic,5IC,5IC,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5id,5ID,5ID,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5ja,5JA,5JA,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5jb,5JB,5JB,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5jc,5JC,5JC,Texto,Sueño / MDPA-MAPA,11,,False,False
+v_5jd,5JD,5JD,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs6a,CS6A,CS6A,Texto,Sueño / MDPA-MAPA,11,"6- Durante el último mes, ¿cómo valoraría en conjunto, la calidad de su sueño?",False,False
+cs6b,CS6B,CS6B,Texto,Sueño / MDPA-MAPA,11,"6- Durante el último mes, ¿cómo valoraría en conjunto, la calidad de su sueño?",False,False
+cs6c,CS6C,CS6C,Texto,Sueño / MDPA-MAPA,11,"6- Durante el último mes, ¿cómo valoraría en conjunto, la calidad de su sueño?",False,False
+cs6d,CS6D,CS6D,Texto,Sueño / MDPA-MAPA,11,"6- Durante el último mes, ¿cómo valoraría en conjunto, la calidad de su sueño?",False,False
+cs7a,CS7A,CS7A,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs7b,CS7B,CS7B,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs7c,CS7C,CS7C,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs7d,CS7D,CS7D,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs8a,CS8A,CS8A,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs8b,CS8B,CS8B,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs8c,CS8C,CS8C,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs8d,CS8D,CS8D,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs9a,CS9A,CS9A,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs9b,CS9B,CS9B,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs9c,CS9C,CS9C,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs9d,CS9D,CS9D,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs10,CS10,CS10,Texto,Sueño / MDPA-MAPA,11,10.- ¿Tienes pareja o compañero/a de habitación?,False,False
+cs10a,CS10A,CS10A,Texto,Sueño / MDPA-MAPA,11,10.- ¿Tienes pareja o compañero/a de habitación?,False,False
+cs10b,CS10B,CS10B,Texto,Sueño / MDPA-MAPA,11,10.- ¿Tienes pareja o compañero/a de habitación?,False,False
+cs10c,CS10C,CS10C,Texto,Sueño / MDPA-MAPA,11,10.- ¿Tienes pareja o compañero/a de habitación?,False,False
+cs10xaa,CS10XAA,CS10XAA,Texto,Sueño / MDPA-MAPA,11,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xab,CS10XAB,CS10XAB,Texto,Sueño / MDPA-MAPA,11,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xac,CS10XAC,CS10XAC,Texto,Sueño / MDPA-MAPA,11,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xad,CS10XAD,CS10XAD,Texto,Sueño / MDPA-MAPA,11,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xba,CS10XBA,CS10XBA,Texto,Sueño / MDPA-MAPA,11,,False,False
+cs10xbb,CS10XBB,CS10XBB,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xbc,CS10XBC,CS10XBC,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xbd,CS10XBD,CS10XBD,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xca,CS10XCA,CS10XCA,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xcb,CS10XCB,CS10XCB,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xcc,CS10XCC,CS10XCC,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xcd,CS10XCD,CS10XCD,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xda,CS10XDA,CS10XDA,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xdb,CS10XDB,CS10XDB,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xdc,CS10XDC,CS10XDC,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xdd,CS10XDD,CS10XDD,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xea,CS10XEA,CS10XEA,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xeb,CS10XEB,CS10XEB,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xec,CS10XEC,CS10XEC,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs10xed,CS10XED,CS10XED,Texto,Sueño / MDPA-MAPA,12,"-Si tienes pareja o compañero/a de habitación con el que duermes, con qué frecuencia, durante el último mes, te ha dicho que has tenido...",False,False
+cs11_1,CS11 1,CS11 1,Texto,Sueño / MDPA-MAPA,12,Posterior a realizar el MAPA,False,False
+cs11_2,CS11 2,CS11 2,Texto,Sueño / MDPA-MAPA,12,Posterior a realizar el MAPA,False,False
+cs11_3,CS11 3,CS11 3,Texto,Sueño / MDPA-MAPA,12,Posterior a realizar el MAPA,False,False
+cs11_4,CS11 4,CS11 4,Texto,Sueño / MDPA-MAPA,12,Posterior a realizar el MAPA,False,False
+cs11_5,CS11 5,CS11 5,Texto,Sueño / MDPA-MAPA,12,Posterior a realizar el MAPA,False,False
+cs11_6a,CS11 6A,CS11 6A,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6b,CS11 6B,CS11 6B,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6c,CS11 6C,CS11 6C,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6d,CS11 6D,CS11 6D,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6e,CS11 6E,CS11 6E,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6f,CS11 6F,CS11 6F,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs11_6g,CS11 6G,CS11 6G,Texto,Sueño / MDPA-MAPA,13,6- ¿Cuántas horas percibió que durmió menos que lo habitual (la diferencia en la duración del sueño habitual con el dormir durante el estudio)?,False,False
+cs12_7,CS12 7,CS12 7,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_8,CS12 8,CS12 8,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_9,CS12 9,CS12 9,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_10,CS12 10,CS12 10,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_11,CS12 11,CS12 11,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12h,CS12 12H,CS12 12H,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12i,CS12 12I,CS12 12I,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12j,CS12 12J,CS12 12J,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12k,CS12 12K,CS12 12K,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12l,CS12 12L,CS12 12L,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12m,CS12 12M,CS12 12M,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs12_12n,CS12 12N,CS12 12N,Texto,Sueño / MDPA-MAPA,13,Posterior a realizar el MDPA,False,False
+cs13a1,CS13A1,CS13A1,Texto,Sueño / MDPA-MAPA,13,Molestias y confort MAPA,False,False
+cs13a2,CS13A2,CS13A2,Texto,Sueño / MDPA-MAPA,13,Molestias y confort MAPA,False,False
+cs13a3,CS13A3,CS13A3,Texto,Sueño / MDPA-MAPA,13,Molestias y confort MAPA,False,False
+cs13a4,CS13A4,CS13A4,Texto,Sueño / MDPA-MAPA,13,Molestias y confort MAPA,False,False
+cs13a5,CS13A5,CS13A5,Texto,Sueño / MDPA-MAPA,13,Molestias y confort MAPA,False,False
+cs13b1,CS13B1,CS13B1,Texto,Sueño / MDPA-MAPA,13,,False,False
+cs13b2,CS13B2,CS13B2,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MAPA,False,False
+cs13b3,CS13B3,CS13B3,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MAPA,False,False
+cs13b4,CS13B4,CS13B4,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MAPA,False,False
+cs13c1,CS13C1,CS13C1,Texto,Sueño / MDPA-MAPA,14,Molestias y confort MDPA,False,False
+cs13c2,CS13C2,CS13C2,Texto,Sueño / MDPA-MAPA,14,Molestias y confort MDPA,False,False
+cs13c3,CS13C3,CS13C3,Texto,Sueño / MDPA-MAPA,14,Molestias y confort MDPA,False,False
+cs13c4,CS13C4,CS13C4,Texto,Sueño / MDPA-MAPA,14,Molestias y confort MDPA,False,False
+cs13c5,CS13C5,CS13C5,Texto,Sueño / MDPA-MAPA,14,Molestias y confort MDPA,False,False
+cs13d1,CS13D1,CS13D1,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MDPA,False,False
+cs13d2,CS13D2,CS13D2,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MDPA,False,False
+cs13d3,CS13D3,CS13D3,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MDPA,False,False
+cs13d4,CS13D4,CS13D4,Texto,Sueño / MDPA-MAPA,14,Incertidumbre MDPA,False,False
+ph,PH,PH,Cálculo (Texto),Otros,14,"Sin almacenar, = If ( CGI EXT::<Campo no hallado> ≥2.5 and CGI EXT:: <Campo no hallado> ≤4.2 and CGI EXT::<Campo no hallado> ≥ 1680 and CGI EXT::<Campo no hallado> ≤ 2580 ; ""NORMODINAMIA"" ; If ( CGI EXT::<Campo no hallado> ≥ 4.2 and CGI EXT::<Campo no hallado> ≥ 1680 and CGI EXT:: <Campo no hallado> ≤ 2580 ; ""IC ELEVADO"" ; If ( CGI EXT::<Campo no hallado> ≥ 2.5 and CGI EXT::<Campo no hallado> ≤ 4.2 and CGI EXT::<Campo no hallado> ≥ 2580 ; ""IRV ELEVADO"" ; If ( CGI EXT::<Campo no hallado> ≤ 2.5 and CGI EXT::<Campo no hallado> ≥ 2580 ; ""HIPODINAMIA"" ; If ( CGI EXT::<Campo no hallado> ≥ 4.2 and CGI EXT::<Campo no hallado>   ≤ 1680 ; ""HIPERDINAMIA"" ; """" ) ) ) ) )",True,False
+riesgo_de_pe_por_ia,RIESGO DE PE POR IA,RIESGO DE PE POR IA,Cálculo (Texto),Otros,14,"Sin almacenar, = If ( CGI EXT::<Campo no hallado> ≤1.45 and CGI EXT:: <Campo no hallado> > 6.46 and CGI EXT::<Campo no hallado> ≤ 5.02 ; ""RIESGO AUMENTADO""; If ( CGI EXT::<Campo no hallado> ≤ 1.45 and CGI EXT::<Campo no hallado> > 6.46 and CGI EXT::<Campo no hallado> > 5.02 and CGI EXT::<Campo no hallado> ≤ 36.68 ;""RIESGO AUMENTADO"" ; If ( CGI EXT::<Campo no hallado> ≥1.45 and CGI EXT::<Campo no hallado> ≤ 14.44 and CGI EXT::<Campo no hallado> > 5.21; ""RIESGO AUMENTADO""; ""DISMINUIDO"") ))",True,False
+evento1,EVENTO1,EVENTO1,Cálculo (Texto),Nacimiento / Evento,14,"= If ( Preeclampsia = 1 or Eclampsia = 1 or HELP = 1 ; ""S""; ""N"" )",True,False
+nro_de_emb_que_se_registra,NRO DE EMB QUE SE REGISTRA,NRO DE EMB QUE SE REGISTRA,Numérico,Otros,14,,False,False
+pas1_dia1_n_3hs_s30,PAS1 DIA1 N 3HS S30,PAS1 DIA1 N 3HS S30,Numérico,Semana 30,14,Indexados,False,False
+pad1_dia1_n_3hs_s30,PAD1 DIA1 N 3HS S30,PAD1 DIA1 N 3HS S30,Numérico,Semana 30,14,,False,False
+fc_dia1_n_3hs_s30,FC DIA1 N 3HS S30,FC DIA1 N 3HS S30,Numérico,Semana 30,14,,False,False
+pas1_dia2_n_3hs_s30,PAS1 DIA2 N 3HS S30,PAS1 DIA2 N 3HS S30,Numérico,Semana 30,14,,False,False
+pad1_dia2_n_3hs_s30,PAD1 DIA2 N 3HS S30,PAD1 DIA2 N 3HS S30,Numérico,Semana 30,14,,False,False
+fc_dia2_n_3hs_s30,FC DIA2 N 3HS S30,FC DIA2 N 3HS S30,Numérico,Semana 30,14,,False,False
+pas1_dia3_n_3hs_s30,PAS1 DIA3 N 3HS S30,PAS1 DIA3 N 3HS S30,Numérico,Semana 30,14,,False,False
+pad1_dia3_n_3hs_s30,PAD1 DIA3 N 3HS S30,PAD1 DIA3 N 3HS S30,Numérico,Semana 30,14,,False,False
+fc_dia3_n_3hs_s30,FC DIA3 N 3HS S30,FC DIA3 N 3HS S30,Numérico,Semana 30,14,,False,False
+pas1_dia4_n_3hs_s30,PAS1 DIA4 N 3HS S30,PAS1 DIA4 N 3HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia4_n_3hs_s30,PAD1 DIA4 N 3HS S30,PAD1 DIA4 N 3HS S30,Numérico,Semana 30,15,,False,False
+fc_dia4_n_3hs_s30,FC DIA4 N 3HS S30,FC DIA4 N 3HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia1_n_4hs_s30,PAS1 DIA1 N 4HS S30,PAS1 DIA1 N 4HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia1_n_4hs_s30,PAD1 DIA1 N 4HS S30,PAD1 DIA1 N 4HS S30,Numérico,Semana 30,15,,False,False
+fc_dia1_n_4hs_s30,FC DIA1 N 4HS S30,FC DIA1 N 4HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia2_n_4hs_s30,PAS1 DIA2 N 4HS S30,PAS1 DIA2 N 4HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia2_n_4hs_s30,PAD1 DIA2 N 4HS S30,PAD1 DIA2 N 4HS S30,Numérico,Semana 30,15,,False,False
+fc_dia2_n_4hs_s30,FC DIA2 N 4HS S30,FC DIA2 N 4HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia3_n_4hs_s30,PAS1 DIA3 N 4HS S30,PAS1 DIA3 N 4HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia3_n_4hs_s30,PAD1 DIA3 N 4HS S30,PAD1 DIA3 N 4HS S30,Numérico,Semana 30,15,,False,False
+fc_dia3_n_4hs_s30,FC DIA3 N 4HS S30,FC DIA3 N 4HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia4_n_4hs_s30,PAS1 DIA4 N 4HS S30,PAS1 DIA4 N 4HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia4_n_4hs_s30,PAD1 DIA4 N 4HS S30,PAD1 DIA4 N 4HS S30,Numérico,Semana 30,15,,False,False
+fc_dia4_n_4hs_s30,FC DIA4 N 4HS S30,FC DIA4 N 4HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia1_n_5hs_s30,PAS1 DIA1 N 5HS S30,PAS1 DIA1 N 5HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia1_n_5hs_s30,PAD1 DIA1 N 5HS S30,PAD1 DIA1 N 5HS S30,Numérico,Semana 30,15,,False,False
+fc_dia1_n_5hs_s30,FC DIA1 N 5HS S30,FC DIA1 N 5HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia2_n_5hs_s30,PAS1 DIA2 N 5HS S30,PAS1 DIA2 N 5HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia2_n_5hs_s30,PAD1 DIA2 N 5HS S30,PAD1 DIA2 N 5HS S30,Numérico,Semana 30,15,,False,False
+fc_dia2_n_5hs_s30,FC DIA2 N 5HS S30,FC DIA2 N 5HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia3_n_5hs_s30,PAS1 DIA3 N 5HS S30,PAS1 DIA3 N 5HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia3_n_5hs_s30,PAD1 DIA3 N 5HS S30,PAD1 DIA3 N 5HS S30,Numérico,Semana 30,15,,False,False
+fc_dia3_n_5hs_s30,FC DIA3 N 5HS S30,FC DIA3 N 5HS S30,Numérico,Semana 30,15,,False,False
+pas1_dia4_n_5hs_s30,PAS1 DIA4 N 5HS S30,PAS1 DIA4 N 5HS S30,Numérico,Semana 30,15,,False,False
+pad1_dia4_n_5hs_s30,PAD1 DIA4 N 5HS S30,PAD1 DIA4 N 5HS S30,Numérico,Semana 30,15,,False,False
+fc_dia4_n_5hs_s30,FC DIA4 N 5HS S30,FC DIA4 N 5HS S30,Numérico,Semana 30,15,,False,False
+prom_noct_pas_s30,PROM NOCT PAS S30,PROM NOCT PAS S30,Cálculo (Numérico),Semana 30,15,= Average (PAS1 DIA1 N 3HS S30;PAS1 DIA2 N 3HS S30;PAS1 DIA3 N 3HS S30;PAS1 DIA4 N 3HS S30;PAS1 DIA1 N 4HS S30;PAS1 DIA2 N 4HS S30; PAS1 DIA3 N 4HS S30;PAS1 DIA4 N 4HS S30;PAS1 DIA1 N 5HS S30;PAS1 DIA2 N 5HS S30;PAS1 DIA3 N 5HS S30;PAS1 DIA4 N 5HS S30 ),True,False
+prom_noct_pad_s30,PROM NOCT PAD S30,PROM NOCT PAD S30,Cálculo (Numérico),Semana 30,15,= Average ( PAD1 DIA1 N 3HS S30; PAD1 DIA2 N 3HS S30;PAD1 DIA3 N 3HS S30;PAD1 DIA4 N 3HS S30;PAD1 DIA1 N 4HS S30;PAD1 DIA2 N 4HS S30;PAD1 DIA3 N 4HS S30;PAD1 DIA4 N 4HS S30;PAD1 DIA1 N 5HS S30; PAD1 DIA2 N 5HS S30;PAD1 DIA3 N 5HS S30;PAD1 DIA4 N 5HS S30),True,False
+prom_noct_fc_s30,PROM NOCT FC S30,PROM NOCT FC S30,Cálculo (Numérico),Semana 30,15,= Average ( FC DIA1 N 3HS S30;FC DIA2 N 3HS S30;FC DIA3 N 3HS S30; FC DIA4 N 3HS S30;FC DIA1 N 4HS S30;FC DIA2 N 4HS S30;FC DIA3 N 4HS S30;FC DIA4 N 4HS S30;FC DIA1 N 5HS S30;FC DIA2 N 5HS S30;FC DIA3 N 5HS S30;FC DIA4 N 5HS S30 ),True,False
+prom_noct_pas_s20,PROM NOCT PAS S20,PROM NOCT PAS S20,Cálculo (Numérico),Semana 20,15,= Average (PAS1 DIA1 N 3HS;PAS1 DIA2 N 3HS ;PAS1 DIA3 N 3HS;PAS1 DIA4 N 3HS;PAS1 DIA1 N 4HS ;PAS1 DIA2 N 4HS;PAS1 DIA3 N 4HS;PAS1 DIA4 N 4HS ;PAS1 DIA1 N 5HS;PAS1 DIA2 N 5HS;PAS1 DIA3 N 5HS ;PAS1 DIA4 N 5HS ),True,False
+prom_noct_pad_s20,PROM NOCT PAD S20,PROM NOCT PAD S20,Cálculo (Numérico),Semana 20,15,= Average ( PAD1 DIA1 N 3HS; PAD1 DIA2 N 3HS ;PAD1 DIA3 N 3HS;PAD1 DIA4 N 3HS;PAD1 DIA1 N 4HS ;PAD1 DIA2 N 4HS;PAD1 DIA3 N 4HS;PAD1 DIA4 N 4HS ;PAD1 DIA1 N 5HS;PAD1 DIA2 N 5HS;PAD1 DIA3 N 5HS ; PAD1 DIA4 N 5HS),True,False
+prom_noct_fc_s20,PROM NOCT FC S20,PROM NOCT FC S20,Cálculo (Numérico),Semana 20,15,= Average ( FC DIA1 N 3HS;FC DIA2 N 3HS;FC DIA3 N 3HS;FC DIA4 N 3HS;FC DIA1 N 4HS;FC DIA2 N 4HS ;FC DIA3 N 4HS ;FC DIA4 N 4HS;FC DIA1 N 5HS ;FC DIA2 N 5HS;FC DIA3 N 5HS;FC DIA4 N 5HS),True,False
